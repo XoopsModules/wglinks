@@ -1,230 +1,4 @@
-<style>
-:root {
-        --primary: #2d6cdf;
-        --primary-dark: #1f4fa8;
-        --secondary: #f4f7fb;
-        --border: #dfe5ee;
-        --text: #263238;
-        --muted: #687582;
-        --success: #2e8b57;
-        --warning: #c98200;
-        --white: #ffffff;
-    }
-
-    * {
-        box-sizing: border-box;
-    }
-    /* pull <div class="xo-help-menu"> to the top */
-    #help-system > tbody > tr > td {
-        vertical-align: top;
-    }
-    .xo-help-menu {
-        margin-top: 0 !important;
-        border-radius: 5px !important;
-    }
-    /* css for help.html*/
-    #help-template {
-        border-radius: 5px !important;
-    }
-    .help-hero {
-        background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-        color: var(--white);
-        border-radius: 14px;
-        padding: 45px 40px;
-        margin-bottom: 30px;
-        box-shadow: 0 8px 25px rgba(31, 79, 168, 0.18);
-    }
-
-    .help-hero h2 {
-        margin: 0 0 10px;
-        font-size: 38px;
-        line-height: 1.2;
-    }
-
-    .help-hero p {
-        margin: 8px 0;
-        font-size: 17px;
-        opacity: 0.94;
-    }
-
-    .help-badge {
-        display: inline-block;
-        margin-top: 15px;
-        padding: 5px 12px;
-        border-radius: 20px;
-        background: rgba(255,255,255,0.18);
-        font-size: 13px;
-        font-weight: 600;
-    }
-
-    .help-card {
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 28px 30px;
-        margin-bottom: 22px;
-        box-shadow: 0 3px 12px rgba(30, 50, 80, 0.05);
-    }
-
-    .help-card h2 {
-        margin-top: 0;
-        color: var(--text-primary);
-        font-size: 25px;
-    }
-
-    .help-card h3 {
-        color: var(--primary);
-        margin-top: 26px;
-    }
-    .help-card h4 {
-        color: var(--primary);
-    }
-
-    .help-card p:last-child {
-        margin-bottom: 0;
-    }
-
-    .help-card a {
-        color: var(--primary);
-        text-decoration: none;
-    }
-
-    .help-card a:hover {
-        text-decoration: underline;
-    }
-
-    .help-toc {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-        gap: 10px;
-        margin-top: 20px;
-    }
-
-    .help-toc a {
-        display: block;
-        background: var(--secondary);
-        border: 1px solid var(--border);
-        padding: 11px 14px;
-        border-radius: 8px;
-        font-weight: 600;
-    }
-
-    .help-toc a:hover {
-        background: #eaf1ff;
-        text-decoration: none;
-    }
-
-    .help-card ul, .help-card ol {
-        padding-left: 24px;
-    }
-
-    .help-card li {
-        margin-bottom: 7px;
-    }
-
-    .help-info,
-    .help-success,
-    .help-warning {
-        padding: 15px 18px;
-        border-radius: 8px;
-        margin: 18px 0;
-    }
-
-    .help-info {
-        border-left: 4px solid var(--primary);
-    }
-
-    .help-success {
-        border-left: 4px solid var(--success);
-    }
-
-    .help-warning {
-        border-left: 4px solid var(--warning);
-    }
-
-    .help-steps {
-        counter-reset: steps;
-        list-style: none;
-        padding-left: 0;
-    }
-
-    .help-steps li {
-        counter-increment: steps;
-        position: relative;
-        padding: 14px 16px 14px 55px;
-        margin-bottom: 10px;
-        border-radius: 8px;
-    }
-
-    .help-steps li::before {
-        content: counter(steps);
-        position: absolute;
-        left: 15px;
-        top: 12px;
-        width: 28px;
-        height: 28px;
-        line-height: 28px;
-        text-align: center;
-        border-radius: 50%;
-        background: var(--primary);
-        color: var(--white);
-        font-weight: 700;
-    }
-
-    .help-code {
-        padding: 2px 6px;
-        border-radius: 4px;
-        background: var(--border);
-        font-family: Consolas, Monaco, monospace;
-        font-size: 0.92em;
-    }
-
-    .help-table-wrapper {
-        overflow-x: auto;
-    }
-
-    .help-table-wrapper table {
-        width: 100%;
-        border-collapse: collapse;
-        margin: 15px 0;
-    }
-
-    .help-table-wrapper table th,
-    .help-table-wrapper table td {
-        padding: 11px 13px;
-        border: 1px solid var(--border);
-        text-align: left;
-        vertical-align: top;
-    }
-
-    .help-table-wrapper table th {
-        font-weight: 700;
-    }
-
-    .help-footer {
-        text-align: center;
-        color: var(--muted);
-        font-size: 13px;
-        margin-top: 35px;
-    }
-
-    @media (max-width: 600px) {
-        .help-wrapper {
-            padding: 15px 12px 40px;
-        }
-
-        .help-hero {
-            padding: 30px 24px;
-        }
-
-        .help-hero h1 {
-            font-size: 30px;
-        }
-
-        .help-card {
-            padding: 22px 20px;
-        }
-    }
-</style>
+<link rel="stylesheet" href="<{$xoops_url}>/modules/wglinks/assets/css/admin/help.css">
 
 <div id="help-template" class="outer">
     <h1 class="head">Help:
@@ -235,17 +9,17 @@
     </h1>
 
     <div class="help-wrapper">
-        <header class="help-hero">
+        <header class="hero">
             <h2>wgLinks</h2>
             <p>Link collections for XOOPS</p>
             <p>
                 Create and organize collections of useful website links with categories
                 and display them to visitors using the templates provided by the module.
             </p>
-            <span class="help-badge">XOOPS 2.7.4+ · PHP 8.4+</span>
+            <span class="badge">XOOPS 2.7.4+ · PHP 8.4+</span>
         </header>
 
-        <section class="help-card">
+        <section class="card">
             <h3>Welcome</h3>
             <p>
                 Welcome to the <strong>wgLinks</strong> help page. This module provides
@@ -255,20 +29,20 @@
                 Categories help group related resources together. The front-end appearance
                 depends on the templates and options available in your installed version.
             </p>
-            <div class="help-info">
+            <div class="info">
                 Most user-side templates are responsive. The project recommends using a
                 Bootstrap-based theme for proper display.
             </div>
-            <div class="help-success">
+            <div class="success">
                 <strong>Tip:</strong>
                 Keep link titles descriptive, place each link in the most suitable category,
                 and periodically check that external URLs are still valid.
             </div>
         </section>
 
-        <section class="help-card">
+        <section class="card">
             <h3>Contents</h3>
-            <div class="help-toc">
+            <div class="toc">
                 <a href="#requirements">Installation &amp; Requirements</a>
                 <a href="#getting-started">Getting Started</a>
                 <a href="#categories">Categories</a>
@@ -280,13 +54,13 @@
             </div>
         </section>
 
-        <section class="help-card" id="requirements">
+        <section class="card" id="requirements">
             <h3>Installation &amp; Requirements</h3>
             <p>
                 Install wgLinks using the standard XOOPS module administration workflow.
                 Before upgrading, back up your database and the current module files.
             </p>
-            <div class="help-table-wrapper">
+            <div class="table-wrapper">
                 <table>
                     <thead>
                     <tr>
@@ -314,26 +88,26 @@
                     </tbody>
                 </table>
             </div>
-            <ol class="help-steps">
+            <ol class="steps">
                 <li>Download and extract the module package.</li>
-                <li>Upload the module directory to your XOOPS <code class="help-code">modules</code> directory.</li>
+                <li>Upload the module directory to your XOOPS <code class="code">modules</code> directory.</li>
                 <li>Install or update the module through XOOPS module administration.</li>
                 <li>Open wgLinks administration and verify the configuration.</li>
             </ol>
-            <div class="help-warning">
+            <div class="warning">
                 <strong>Before upgrading:</strong>
                 Back up the database and module directory, and follow any version-specific
                 instructions included in the release.
             </div>
         </section>
 
-        <section class="help-card" id="getting-started">
+        <section class="card" id="getting-started">
             <h3>Getting Started</h3>
             <p>
                 After installing wgLinks, open the module from the XOOPS administration area.
                 The exact names and available actions may vary between module versions.
             </p>
-            <ol class="help-steps">
+            <ol class="steps">
                 <li>Open <strong>Administration → Modules</strong>.</li>
                 <li>Open <strong>wgLinks</strong>.</li>
                 <li>Create categories to organize your link collection.</li>
@@ -342,14 +116,14 @@
                 <li>Sort the links by drag&drop.</li>
                 <li>Open the public-facing module page and check the result.</li>
             </ol>
-            <div class="help-success">
+            <div class="success">
                 <strong>Recommended workflow:</strong>
                 Create your category structure first, then add links with clear titles,
                 correct destination URLs, and useful descriptions where supported.
             </div>
         </section>
 
-        <section class="help-card" id="categories">
+        <section class="card" id="categories">
             <h3>Managing Categories</h3>
             <p>
                 Categories are the main way to organize links in wgLinks. Use them to group
@@ -362,14 +136,14 @@
                 <li>Avoid creating several categories that serve the same purpose.</li>
                 <li>Review category assignments when a link changes topic or purpose.</li>
             </ul>
-            <div class="help-info">
+            <div class="info">
                 The repository identifies category support as a core feature. Refer to the
                 administration screens in your installed version for the available category
                 fields and actions.
             </div>
         </section>
 
-        <section class="help-card" id="links">
+        <section class="card" id="links">
             <h3>Managing Links</h3>
             <p>
                 Use the module's administration area to maintain the links in your collection.
@@ -389,14 +163,14 @@
                 <li>Update titles and descriptions when a website changes.</li>
                 <li>Check external links periodically; other websites may move or go offline.</li>
             </ul>
-            <div class="help-warning">
+            <div class="warning">
                 <strong>Important:</strong>
                 Test destination URLs before publishing them. A link can be syntactically valid
                 but still lead to a missing page or an unexpected destination.
             </div>
         </section>
 
-        <section class="help-card" id="templates">
+        <section class="card" id="templates">
             <h3>Templates and Theme</h3>
             <p>
                 The module's public pages are rendered using XOOPS templates. Most user-side
@@ -412,7 +186,7 @@
             </ul>
         </section>
 
-        <section class="help-card" id="permissions">
+        <section class="card" id="permissions">
             <h3>Permissions</h3>
             <p>
                 Configure access through the XOOPS group and module permission controls
@@ -423,14 +197,14 @@
                 <li>Check permissions when an administrator or visitor cannot see expected content.</li>
                 <li>After changing permissions, test the module while logged in as a member of the relevant group.</li>
             </ul>
-            <div class="help-warning">
+            <div class="warning">
                 <strong>Security recommendation:</strong>
                 Grant editing and deletion rights only to users who are responsible for
                 maintaining the link collection.
             </div>
         </section>
 
-        <section class="help-card" id="troubleshooting">
+        <section class="card" id="troubleshooting">
             <h3>Troubleshooting</h3>
             <h4>The module page does not display correctly</h4>
             <ul>
@@ -458,7 +232,7 @@
             </ul>
         </section>
 
-        <section class="help-card" id="support">
+        <section class="card" id="support">
             <h3>Support &amp; Development</h3>
             <p>
                 wgLinks is a XOOPS module for managing link collections.
@@ -480,7 +254,7 @@
 
         </section>
 
-        <section class="help-card">
+        <section class="card">
             <h3>License</h3>
             <p>
                 wgLinks is distributed under the GNU General Public License (GPL).
@@ -488,7 +262,7 @@
             </p>
         </section>
 
-        <footer class="help-footer">
+        <footer class="footer">
             <p>wgLinks · Link Collections for XOOPS</p>
             <p>Documentation based on the module repository description</p>
         </footer>
