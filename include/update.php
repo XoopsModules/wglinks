@@ -21,7 +21,7 @@
 defined('XOOPS_ROOT_PATH') || exit('Restricted access');
 
 use XoopsModules\Wglinks;
-use XoopsModules\Wgfilemanager\Common\MigrateHelper;
+use XoopsModules\Wglinks\Common\MigrateHelper;
 use Xoops\ModuleTools\Common;
 use Xmf\Database\Migrate;
 

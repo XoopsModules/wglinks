@@ -42,7 +42,7 @@ $modversion['release_file']        = \XOOPS_URL . '/modules/wglinks/docs/release
 $modversion['manual']              = 'link to manual file';
 $modversion['manual_file']         = \XOOPS_URL . '/modules/wglinks/docs/install.txt';
 $modversion['min_php']             = '8.4';
-$modversion['min_xoops']           = '2.7.4';
+$modversion['min_xoops']           = '2.7.5';
 $modversion['min_admin']           = '1.2';
 $modversion['min_db']              = ['mysql' => '5.7.8', 'mysqli' => '5.7.8', 'mariadb' => '10.6'];
 $modversion['image']               = 'assets/images/wglinks_logo.png';
