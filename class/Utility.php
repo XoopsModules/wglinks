@@ -32,11 +32,11 @@ defined('XOOPS_ROOT_PATH') || exit('Restricted access');
  */
 class Utility
 {
-    use Common\VersionChecks; //checkVerXoops, checkVerPhp Traits
+    use \Xoops\ModuleTools\Common\VersionChecks; //checkVerXoops, checkVerPhp Traits
 
-    use Common\ServerStats; // getServerStats Trait
+    use \Xoops\ModuleTools\Common\ServerStats; // getServerStats Trait
 
-    use Common\FilesManagement; // Files Management Trait
+    use \Xoops\ModuleTools\Common\FilesManagement; // Files Management Trait
 
     /**
      * truncateHtml can truncate a string up to a number of characters while preserving whole words and HTML tags
